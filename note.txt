@@ -1,0 +1,16 @@
+python -m venv venv
+venv\scripts\activate
+pip install django
+django-admin startproject piptouvdj .
+python manage.py startapp app1
+
+pip freeze > requirements.txt
+
+python manage.py runserver
+
+uv init
+uv add -r requirements.txt
+
+
+
+pip install APScheduler
